@@ -49,7 +49,8 @@ Predicting that a scaled vehicle will fail to stop before it happens, then turni
 - 📊 **Result**: Transformer reached 92.6% precision and 86.1% recall on 2,033 test runs
 - 🔍 **Finding**: 96.8% of detected failures were already flagged at the start, which led to a two-stage alert (before driving, while driving)
 
----
+---<img width="1562" height="979" alt="image" src="https://github.com/user-attachments/assets/910128b8-d7d0-4ade-85b6-4a2da3e90eb9" />
+
 
 ### 🛠️ Tools
 
