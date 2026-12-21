@@ -7,7 +7,7 @@ first model why a robot gets stuck, then let reinforcement learning adapt on top
 
 - 🔭 I'm currently working on **rover-link**: hardware validation of a variable-length linked rover pair
 - 🌱 I'm currently learning ROS 2, C++ and robot dynamics
-- 🤖 I'm interested in field robotics and terrain-adaptive mobility
+- 🤖 I'm interested in unmanned ground and aerial vehicles, field robotics, and terrain-adaptive mobility
 - 💬 Ask me about MuJoCo, PPO, and turning a physics model into a control rule
 - 📫 How to reach me: hoyejin11@gmail.com
 - ⚡ Fun fact: I study physics, but most of my time goes to rovers that get stuck
