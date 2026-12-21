@@ -19,6 +19,12 @@ first model why a robot gets stuck, then let reinforcement learning adapt on top
 - 🛰️ [**rover-link**](https://github.com/hoyejin11/Rover-link)
   Two small rovers joined by a variable-length link. A rigid-support model predicts where the pair stalls, and a PPO policy using only onboard signals learns to escape.
   🏆 KAI Award, 2026 Future Aerospace Conference
+
+
+https://github.com/user-attachments/assets/671b7bd5-e10f-4adc-94ad-2c47a5ab6cc5
+
+
+  
 - 👶 [**SmartGlide**](https://github.com/hoyejin11/SmartGlide)
   A stroller that brakes by itself. Learned models request a deceleration and a physics layer bounds it.
 - 🚗 [**Emergency-braking failure prediction**](https://github.com/hoyejin11/ML_emergency-stop-prediction-pybullet)
