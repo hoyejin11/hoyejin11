@@ -16,7 +16,7 @@ first model why a robot gets stuck, then let reinforcement learning adapt on top
 
 ### 🚀 Projects
 
-#### 🛰️ [rover-link](https://github.com/hoyejin11/Rover-link)
+#### 🌕 [rover-link](https://github.com/hoyejin11/Rover-link)
 Small rovers are light and cheap, but mobility is their bottleneck: on bumps as large as the rover itself, they stall, and more torque does not help. Joining two rovers with a variable-length link lets the pair cross terrain that stops a single one.
 
 - 🧩 **Problem**: small size limits mobility. A single rover stalls on body-scale terrain no matter how hard the wheels push
